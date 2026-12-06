@@ -6,8 +6,8 @@ These scripts go in `%appdata%/Microsoft/Windows/Start Menu/Programs/Startup/`
 
 ## Zurg Installation
 
-1. Download [zurg.exe](https://github.com/debridmediamanager/zurg-testing/tree/main/releases/) and [rclone.exe](https://rclone.org/downloads/) and put them in `C:/zurg/`.
-2. Save [config.yml](https://raw.githubusercontent.com/debridmediamanager/zurg-testing/main/config.yml) and [rclone.conf](https://raw.githubusercontent.com/debridmediamanager/zurg-testing/main/rclone.conf) to `C:/zurg/`.
+1. Download [zurg.exe](https://github.com/debridmediamanager/zurg-public/releases) and [rclone.exe](https://rclone.org/downloads/) and put them in `C:/zurg/`.
+2. Save [config.yml](https://raw.githubusercontent.com/debridmediamanager/zurg-public/main/config.yml) and [rclone.conf](https://raw.githubusercontent.com/debridmediamanager/zurg-public/main/rclone.conf) to `C:/zurg/`.
 3. Edit `config.yml` and add your token.
 4. Edit `rclone.conf`, update `url` references to `zurg` with `localhost`. For example `url: http://zurg:9999/dav` becomes `url: http://localhost:9999/dav`; you should replace two occurrences, one for `dav` and one for `http`
 5. Save [zurg.vbs](https://raw.githubusercontent.com/ignamiranda/plex_debrid_zurg_scripts/main/zurg.vbs) and [rclone_zurg.vbs](https://raw.githubusercontent.com/ignamiranda/plex_debrid_zurg_scripts/main/rclone_zurg.vbs) from this repo and put them in `%appdata%/Microsoft/Windows/Start Menu/Programs/Startup/`.
@@ -30,4 +30,4 @@ Get [Python](https://www.python.org/downloads/), if you don't have it.
 
 ---
 
-This is my way of doing it. Check out the other [guides](https://github.com/debridmediamanager/zurg-testing#guides) if you want.
+This is my way of doing it. Check out the other [guides](https://notes.debridmediamanager.com/zurg/) if you want.
